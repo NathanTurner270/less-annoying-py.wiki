@@ -1,13 +1,9 @@
-# API Reference
-
-This page will show you how to use the LessAnnoyingPy module.
-
-##  LACRM Class
+# LACRM Class
 This class is the main connection between python and the LACRM API.
 
-### Parameters:
+## Parameters:
 
-#### token_location | optional
+###### token_location | optional
 file location of the .json to be used to hold important data that should not be in the code.
 The structure of the .json is as follows: 
 ```json
@@ -19,29 +15,29 @@ The structure of the .json is as follows:
 }
 ```
 
-#### url | optional
+###### url | optional
 the API endpoint for LACRM. There is never a need to change this. 
 
 *NOTE: Both of these tokens can be found [here](https://account.lessannoyingcrm.com/app/Settings/Api)*
 
 -----
 
-### Methods:
+## Methods:
 
-#### create_contact()
+### create_contact()
 The CreateContact function is used to add a new contact or company to your CRM. You should probably familiarize yourself with the [difference between contacts and companies](https://www.lessannoyingcrm.com/help/difference-between-companies-and-contacts) before using this function, because it might make a little more sense that way.
 
-##### Parameters:
+#### Parameters:
 
 ###### contact | required
 Contact object containing all the needed information to pass to the crm API. This uses the Contact class. Further documentation on this class can be found in the Contact section of this Wiki
 
 -----
 
-#### get_contact()
+### get_contact()
 The GetContact function is used to retrieve a contact's information.
 
-##### Parameters:
+#### Parameters:
 
 ###### ContactId | required
 This is the Id of the contact. If you added the contact via the API, you'll already have the Id. If you're using a contact that you entered from the CRM, [this page](https://help.lessannoyingcrm.com/help/getting-started-with-the-api#findingid) explains how to find the Id.
@@ -50,10 +46,10 @@ This is the Id of the contact. If you added the contact via the API, you'll alre
 
 -----
 
-#### edit_contact()
+### edit_contact()
 The EditContact function is used to edit an existing contact.
 
-##### Parameters:
+#### Parameters:
 
 ###### contact | required
 Contact object containing all the needed information to pass to the crm API. This uses the Contact class. Further documentation on this class can be found in the Contact section of this Wiki
@@ -62,10 +58,10 @@ All other fields are the same as the [CreateContact ](https://www.lessannoyingcr
 
 -----
 
-#### delete_contact()
+### delete_contact()
 The DeleteContact function is used to remove contacts from your CRM.
 
-##### Parameters:
+#### Parameters:
 
 ###### ContactId | required
 The Id of a the contact you want to delete. [Here are instructions for finding the correct ContactId](https://help.lessannoyingcrm.com/help/getting-started-with-the-api#findingid).
@@ -74,12 +70,12 @@ The Id of a the contact you want to delete. [Here are instructions for finding t
 
 -----
 
-#### search_contacts()
+### search_contacts()
 The SearchContacts function is used to retrieve a list of contacts and companies that match a
 
 If successful, this function will return an array with a list of matching contacts and companies.
 
-##### Parameters:
+#### Parameters:
 
 ###### SearchTerms | required
 The terms you want to search for (contact name, email, phone, etc.). This will search all fields for all contacts and companies in your CRM. If you want to return a list of all contacts and companies without a search filter, pass an empty string.
