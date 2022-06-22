@@ -1,5 +1,3 @@
-# Usage
-
 ## Importing
 
 You can import the module form within your python script by putting:
