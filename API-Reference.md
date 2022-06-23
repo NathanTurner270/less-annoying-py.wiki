@@ -328,5 +328,3 @@ The GetUserInfo function is used to retrieve meta information about your CRM acc
 
 ### get_custom_fields()
 The GetCustomFields function is used to retrieve a list of all the custom contact/company fields you've created in your CRM.
-
------
